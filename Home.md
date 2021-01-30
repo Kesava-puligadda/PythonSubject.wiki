@@ -16,6 +16,11 @@
 *used line strip and split functions to find the words.
 *using loop if the word is found d[word] and it is repeated d[word]+1
 *again the process is repeated.
+
+
+Video Link :https://drive.google.com/file/d/11Sn4xNG-5GB8vFbgY_yG2a0si_YEbTo3/view?usp=sharing 
+
+
 *finally the response (output) is written into given file.
 
 
