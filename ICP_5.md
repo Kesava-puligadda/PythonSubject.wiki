@@ -7,3 +7,16 @@
 
 
 # ########### PROGRAM 2 #############
+
+* First here we will Import the Libraries, datasets initally.
+* then we convert the string values into int and split the data into train , test data.
+* choose the model and import it, try evaluating the data with that model.
+* finally visualize it.
+
+
+# ######### PROGRAM 3 ############
+
+* Same as before program , we import the libraries, datasets and get string values as int.
+* after doing the same as earlier , we get data and visualize it.
+* here correlate the top models and apply selected model on the data again.
+* again visualize it and that's the output.
