@@ -1,4 +1,4 @@
-#  **########################################## PROGRAM 1 ###################################################**
+#  **############ PROGRAM 1 #################**
 
 * First we will import the libraries and datasets initially.
 * then we will peek the data and scatter the plots for selected ones.
@@ -6,4 +6,4 @@
 * get output and plot them
 
 
-# ###################################### PROGRAM 2 ###################################################
+# ########### PROGRAM 2 #############
