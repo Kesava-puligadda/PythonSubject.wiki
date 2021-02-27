@@ -1,4 +1,4 @@
-# ############### QUESTION 1 ###################
+# #### QUESTION 1 ####
 
 1.Apply K means clustering in thedata set provided below:https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy
 (You can find data description in this link https://umkc.box.com/s/okcxw829g3m5efkljbtwpoft23bmvvnw)
@@ -34,9 +34,9 @@ Silhouette score after scaling when k = 4 is : 0.1976074492720698
 ########## Question 3 ##############
 
 1. Repeat same steps as above till replacing the null values of selected column.
-2.Find cluster values and use elbow method.
-3.Then use PCA method.
-4.after using PCA method apply for both Train data and test data.
+2. Find cluster values and use elbow method.
+3. Then use PCA method.
+4. after using PCA method apply for both Train data and test data.
 5. Again repeat same by using elbow method and finding silhouette score.
 
 
