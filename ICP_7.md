@@ -34,7 +34,7 @@ acc_knn = round(svc.score(X_train_tfidf, twenty_train.target) * 100, 2)
 print("SVC accuracy is:", acc_knn / 100)
 
 
-**### ## # *************** PROGRAM 2 ******************
+# **### ## # *************** PROGRAM 2 ******************
 
 ######## Import the required Lib files ###########
 
