@@ -1,7 +1,7 @@
 Video Link : https://drive.google.com/file/d/1XhxFdVd5Mahg6Zh99SBbFmyGVEo0B2RN/view?usp=sharing
 
 ### Program 1 
-###  Change the classifier in the given source code to ----------
+###  Change the classifier in the given source code
 * SVM and see how accuracy changes
 * Set the tfidf vectorizer parameter to use bigram and see how the accuracy changes Tfidf Vectorizer(ngram_range=(1,2))
 * Set tfidf vectorizer argument to use stop_words='english' and see how accuracy changes
