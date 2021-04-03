@@ -94,7 +94,7 @@ print(SStemmer.stem(t))
 
 ###  Lemmenization 
 
-###  Lemmenization also same as POS --------
+###  Lemmenization also same as POS 
 
 ```
 lemmatizer = WordNetLemmatizer()
