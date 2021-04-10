@@ -69,3 +69,5 @@ GloVe: Global Vectors for Word Representation
 * Challenges we faced finding the errors as we have two ways of getting output. we got only one or two errors.
 
 * Another one is one of the program didnn't had data set. In PPT code is given but it is throwing error, we had to google it and get the data.
+
+### Submitted the feedback form
