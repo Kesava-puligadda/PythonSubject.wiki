@@ -44,7 +44,7 @@ print(df.head())
 
 ![](https://github.com/Kesava-puligadda/PythonSubject/blob/main/ICP_IMAGES/program3_1.JPG)
 
-https://github.com/Kesava-puligadda/PythonSubject/blob/main/ICP_IMAGES/program3_2.JPG
+![](https://github.com/Kesava-puligadda/PythonSubject/blob/main/ICP_IMAGES/program3_2.JPG)
 
 ### 4. Video link  : https://drive.google.com/file/d/1FhFDxFps-bzp9VY_UKPgDe4_XvXy9bRd/view?usp=sharing
 
