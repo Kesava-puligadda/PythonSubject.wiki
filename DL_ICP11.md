@@ -45,3 +45,17 @@
 ![](https://github.com/Kesava-puligadda/PythonSubject/blob/main/DL_ICP11/Snapshots/program3_1.JPG)
 
 ![](https://github.com/Kesava-puligadda/PythonSubject/blob/main/DL_ICP11/Snapshots/program3_2.JPG)
+
+###  Video link : https://drive.google.com/file/d/1lEIwjdaDrLGjJHHrKXhCKuTYQbdoWne5/view?usp=sharing
+
+### Learnings
+### today we learned about CNN , Hyper parameters and Image classification
+### * Foundation of CNN
+### * Convolution of Colour images etc..
+
+### Challenges faced
+
+### * Challenges we faced are getting the labels for the images in output.
+### * normally they are coming as image 1 and image 2 but i tried for label names to print in output.
+
+### Submitted the feedback form
